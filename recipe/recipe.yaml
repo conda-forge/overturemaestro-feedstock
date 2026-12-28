@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.1"
+  version: "0.9.0"
 
 package:
   name: overturemaestro
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/overturemaestro/overturemaestro-${{ version }}.tar.gz
-  sha256: e0fa53df6bd3a5b585397bcc1f52df1516cd33ab5cb2e19a9357559246f9345a
+  sha256: 541b1aad82eb32a4e2896c8339db8bbc127e414ed55a18980995ad8bd9061463
 
 build:
   number: 0
@@ -27,24 +27,23 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - overturemaps >=0.8.0
     - geopandas >=1.0
     - shapely >=2.0.6
     - pyarrow >=16.0.0
     - rich >=12.0.0
     - geoarrow-rust-core >=0.4.0
     - pooch >=1.6.0
-    - aiohttp >=3.8.0
+    - aiohttp >=3.8.3
     - fsspec >=2021.04.0
     - geopy >=2.0.0
     - numpy >=1.26.0
     - python-duckdb >=1.1.2
     - psutil >=5.6.2
-    - rq_geo_toolkit >=2026.10.1
+    - rq_geo_toolkit >=2026.11.2
+    - tenacity >=6.1.0
    # Extra: cli
-    - typer >=0.9.0
+    - typer >=0.18.0
     - s2sphere >=0.2.5
-    - click >=8.2.1
 
 tests:
   - python:
